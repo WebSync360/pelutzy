@@ -1,0 +1,930 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>PELUTZY | Crypto Content Writer & Narrative Simplifier</title>
+    <meta
+      name="description"
+      content="Turning complex crypto and Web3 ideas into clear, understandable content that makes sense to everyday people."
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&family=Inter:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              brandDark: "#05020a", // Deep midnight luxury violet
+              peluPurple: "#a855f7", // Vibrant luxury purple from assets
+              peluNeon: "#c084fc", // Bright neon tint for highlights
+              glassBorder: "rgba(168, 85, 247, 0.15)",
+            },
+            fontFamily: {
+              sans: ["Outfit", "sans-serif"],
+              body: ["Inter", "sans-serif"],
+            },
+          },
+        },
+      };
+    </script>
+
+    <style>
+      /* Premium Purple Scrollbar */
+      ::-webkit-scrollbar {
+        width: 5px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #05020a;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #a855f7;
+        border-radius: 10px;
+      }
+
+      /* Fluid Animations */
+      .reveal {
+        opacity: 0;
+        transform: translateY(20px);
+        transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+      }
+      .reveal.active {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      .glass-nav {
+        background: rgba(5, 2, 10, 0.75);
+        backdrop-filter: blur(20px);
+        border-bottom: 1px solid rgba(168, 85, 247, 0.15);
+      }
+    </style>
+  </head>
+
+  <body class="bg-brandDark text-white font-body antialiased overflow-x-hidden">
+    <nav class="fixed top-0 w-full z-[100] glass-nav">
+      <div
+        class="max-w-7xl mx-auto px-6 h-24 flex items-center justify-between"
+      >
+        <div class="flex items-center gap-4">
+          <div class="relative group">
+            <div
+              class="absolute -inset-1 bg-gradient-to-r from-peluPurple to-purple-400 rounded-full blur opacity-20 group-hover:opacity-60 transition duration-500"
+            ></div>
+            <img
+              src="pelu2.jpg"
+              class="relative w-12 h-12 rounded-full border border-peluPurple/40 object-cover"
+              alt="Pelutzy Avatar"
+            />
+          </div>
+          <div class="flex flex-col text-left">
+            <span
+              class="font-sans font-extrabold text-white text-xl tracking-tight leading-none uppercase"
+              >Pelutzy</span
+            >
+            <span
+              class="text-[10px] font-semibold uppercase tracking-[0.2em] text-peluPurple mt-1"
+              >Content Simplifier</span
+            >
+          </div>
+        </div>
+
+        <div class="hidden md:flex items-center gap-10">
+          <a
+            href="#about"
+            class="text-[11px] font-medium uppercase tracking-widest text-gray-400 hover:text-white transition-all"
+            >My Story</a
+          >
+          <a
+            href="#expertise"
+            class="text-[11px] font-medium uppercase tracking-widest text-gray-400 hover:text-white transition-all"
+            >Capabilities</a
+          >
+          <a
+            href="#services"
+            class="text-[11px] font-medium uppercase tracking-widest text-gray-400 hover:text-white transition-all"
+            >Services</a
+          >
+          <a
+            href="#contact"
+            class="text-[11px] font-medium uppercase tracking-widest text-gray-400 hover:text-white transition-all"
+            >Let's Talk</a
+          >
+        </div>
+
+        <div class="flex items-center gap-6">
+          <a
+            href="https://x.com/Pelutzy"
+            target="_blank"
+            class="text-white/60 hover:text-peluPurple transition-colors"
+          >
+            <iconify-icon icon="ri:twitter-x-fill" width="20"></iconify-icon>
+          </a>
+          <a
+            href="https://x.com/Pelutzy"
+            target="_blank"
+            class="relative group px-6 py-2.5 border border-peluPurple/40 rounded-full overflow-hidden transition-all duration-300 hover:border-peluPurple"
+          >
+            <span
+              class="relative z-10 text-white text-[11px] font-bold uppercase tracking-widest"
+              >Work With Me</span
+            >
+            <div
+              class="absolute inset-0 bg-peluPurple translate-y-[101%] group-hover:translate-y-0 transition-transform duration-300"
+            ></div>
+          </a>
+        </div>
+      </div>
+    </nav>
+
+    <section id="about" class="relative pt-24 pb-16 px-6 overflow-hidden">
+  <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+    
+    <div class="reveal relative flex justify-center lg:justify-start">
+      <div class="relative group w-72 h-[380px] sm:w-80 sm:h-[430px] md:w-96 md:h-[480px]">
+        
+        <div class="absolute -inset-1 bg-gradient-to-b from-peluPurple via-purple-500 to-peluNeon rounded-2xl blur-md opacity-75 group-hover:opacity-100 group-hover:blur-lg transition-all duration-700"></div>
+        
+        <div class="relative h-full w-full bg-brandDark border-[3px] border-peluPurple/60 rounded-2xl overflow-hidden shadow-[0_0_40px_rgba(168,85,247,0.25)]">
+          
+          <img src="pelu2.jpg" alt="Pelutzy Portrait" class="w-full h-full object-cover transition-all duration-700">
+          
+          <div class="absolute bottom-0 w-full p-6 bg-gradient-to-t from-brandDark via-brandDark/90 to-transparent">
+            <div class="flex justify-between items-end">
+              <div>
+                <p class="font-sans font-semibold text-[10px] text-peluNeon mb-1 uppercase tracking-widest">Main Focus</p>
+                <h3 class="font-sans font-extrabold text-xl text-white tracking-tight uppercase">Pelutzy // Writer</h3>
+              </div>
+              <div class="h-10 w-10 flex items-center justify-center border border-purple-500/30 rounded bg-brandDark/80 backdrop-blur-md">
+                <iconify-icon icon="ri:quill-pen-line" class="text-peluPurple text-xl"></iconify-icon>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <div class="reveal">
+      
+      <h2 class="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-sans font-extrabold tracking-tight text-white mb-6 uppercase leading-tight">
+        The Best Explanation <br> <span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-purple-300 to-peluPurple">Wins Attention.</span>
+      </h2>
+
+      <div class="space-y-6 text-gray-300 font-normal text-sm sm:text-base md:text-lg leading-relaxed">
+        <p>
+          The crypto space is full of information, but not all of it is accessible. My role is to bridge that gap, turning technical, confusing, or advanced Web3 concepts into content that actually makes sense to everyday users.
+        </p>
+        
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-4">
+          
+          <div class="p-5 bg-purple-950/10 border-[2px] border-peluPurple/20 rounded-xl hover:border-peluPurple hover:shadow-[0_0_20px_rgba(168,85,247,0.15)] transition-all duration-300">
+            <p class="text-xs font-sans font-bold text-peluNeon mb-2 uppercase tracking-widest">Simple Language</p>
+            <p class="text-xs sm:text-sm text-gray-400 leading-normal">Breaking down complex blockchain fundamentals and DeFi trends into easy words.</p>
+          </div>
+          
+          <div class="p-5 bg-purple-950/10 border-[2px] border-peluPurple/20 rounded-xl hover:border-peluPurple hover:shadow-[0_0_20px_rgba(168,85,247,0.15)] transition-all duration-300">
+            <p class="text-xs font-sans font-bold text-peluPurple mb-2 uppercase tracking-widest">Clear Education</p>
+            <p class="text-xs sm:text-sm text-gray-400 leading-normal">Creating educational and engaging content that helps readers understand and learn faster.</p>
+          </div>
+
+        </div>
+
+        <p class="pt-6 border-t border-purple-950/40 text-xs sm:text-sm italic text-gray-400">
+          "Most people don't struggle with crypto because it's hard. They struggle because it's not explained clearly."
+        </p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<div class="max-w-7xl mx-auto px-6 my-4">
+  <hr class="border-t border-purple-950/40 relative">
+  <div class="w-16 h-[2px] bg-gradient-to-r from-peluPurple to-transparent -mt-[1.5px]"></div>
+</div>
+
+<section id="expertise" class="relative pt-24 pb-16 px-6 overflow-hidden">
+  <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
+    
+    <div class="reveal lg:col-span-5 lg:sticky lg:top-32">
+      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-peluPurple/30 bg-peluPurple/5 mb-4">
+        <span class="text-[10px] font-bold uppercase tracking-[0.2em] text-peluPurple">Core Capabilities</span>
+      </div>
+      <h2 class="text-3xl sm:text-4xl md:text-5xl font-sans font-extrabold tracking-tight text-white mb-6 uppercase leading-tight">
+        Making Web3 <br><span class="text-peluPurple">Easy to Follow</span> For Everyone.
+      </h2>
+      <p class="text-sm sm:text-base text-gray-400 leading-relaxed font-normal max-w-md">
+        I take deep technical details and reframe them into clear stories. Here is exactly how I help crypto projects connect with their audience.
+      </p>
+    </div>
+
+    <div class="reveal lg:col-span-7 space-y-4" style="transition-delay: 200ms;">
+      
+      <div class="p-6 bg-purple-950/5 border border-purple-950/40 rounded-xl hover:border-peluPurple/50 hover:bg-purple-950/10 transition-all duration-300 group">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-3">
+          <div class="flex items-center gap-3">
+            <span class="text-xs font-mono px-2 py-1 bg-peluPurple/10 text-peluPurple rounded-sm">01</span>
+            <h3 class="font-sans font-bold text-lg sm:text-xl text-white group-hover:text-peluPurple transition-colors">Crypto Simplification</h3>
+          </div>
+          <iconify-icon icon="ri:bubble-chart-line" class="text-gray-600 group-hover:text-peluPurple transition-colors text-2xl hidden sm:block"></iconify-icon>
+        </div>
+        <p class="text-xs sm:text-sm text-gray-400 leading-relaxed">
+          Breaking down complex blockchain and DeFi concepts into simple language that anyone can quickly understand.
+        </p>
+      </div>
+
+      <div class="p-6 bg-purple-950/5 border border-purple-950/40 rounded-xl hover:border-peluPurple/50 hover:bg-purple-950/10 transition-all duration-300 group">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-3">
+          <div class="flex items-center gap-3">
+            <span class="text-xs font-mono px-2 py-1 bg-peluPurple/10 text-peluPurple rounded-sm">02</span>
+            <h3 class="font-sans font-bold text-lg sm:text-xl text-white group-hover:text-peluPurple transition-colors">Web3 Content Writing</h3>
+          </div>
+          <iconify-icon icon="ri:file-text-line" class="text-gray-600 group-hover:text-peluPurple transition-colors text-2xl hidden sm:block"></iconify-icon>
+        </div>
+        <p class="text-xs sm:text-sm text-gray-400 leading-relaxed">
+          Creating highly educational and engaging written content designed specifically for crypto audiences and native readers.
+        </p>
+      </div>
+
+      <div class="p-6 bg-purple-950/5 border border-purple-950/40 rounded-xl hover:border-peluPurple/50 hover:bg-purple-950/10 transition-all duration-300 group">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-3">
+          <div class="flex items-center gap-3">
+            <span class="text-xs font-mono px-2 py-1 bg-peluPurple/10 text-peluPurple rounded-sm">03</span>
+            <h3 class="font-sans font-bold text-lg sm:text-xl text-white group-hover:text-peluPurple transition-colors">Narrative Design</h3>
+          </div>
+          <iconify-icon icon="ri:git-commit-line" class="text-gray-600 group-hover:text-peluPurple transition-colors text-2xl hidden sm:block"></iconify-icon>
+        </div>
+        <p class="text-xs sm:text-sm text-gray-400 leading-relaxed">
+          Structuring core project ideas and visions so they are much easier to absorb, follow, and remember.
+        </p>
+      </div>
+
+      <div class="p-6 bg-purple-950/5 border border-purple-950/40 rounded-xl hover:border-peluPurple/50 hover:bg-purple-950/10 transition-all duration-300 group">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-3">
+          <div class="flex items-center gap-3">
+            <span class="text-xs font-mono px-2 py-1 bg-peluPurple/10 text-peluPurple rounded-sm">04</span>
+            <h3 class="font-sans font-bold text-lg sm:text-xl text-white group-hover:text-peluPurple transition-colors">Research-Based Writing</h3>
+          </div>
+          <iconify-icon icon="ri:search-eye-line" class="text-gray-600 group-hover:text-peluPurple transition-colors text-2xl hidden sm:block"></iconify-icon>
+        </div>
+        <p class="text-xs sm:text-sm text-gray-400 leading-relaxed">
+          Studying heavy, technical information and converting it into highly readable, valuable insights.
+        </p>
+      </div>
+
+      <div class="p-6 bg-purple-950/5 border border-purple-950/40 rounded-xl hover:border-peluPurple/50 hover:bg-purple-950/10 transition-all duration-300 group">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-3">
+          <div class="flex items-center gap-3">
+            <span class="text-xs font-mono px-2 py-1 bg-peluPurple/10 text-peluPurple rounded-sm">05</span>
+            <h3 class="font-sans font-bold text-lg sm:text-xl text-white group-hover:text-peluPurple transition-colors">Community Education</h3>
+          </div>
+          <iconify-icon icon="ri:team-line" class="text-gray-600 group-hover:text-peluPurple transition-colors text-2xl hidden sm:block"></iconify-icon>
+        </div>
+        <p class="text-xs sm:text-sm text-gray-400 leading-relaxed">
+          Helping regular users fully understand crypto networks, protocols, and how everything works under the hood.
+        </p>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<div class="max-w-7xl mx-auto px-6 my-4">
+  <hr class="border-t border-purple-950/40 relative">
+  <div class="w-16 h-[2px] bg-gradient-to-r from-peluPurple to-transparent -mt-[1.5px]"></div>
+</div>
+
+    <section
+      id="hero"
+      class="relative min-h-screen flex items-center pt-28 pb-16 overflow-hidden"
+    >
+      <div
+        class="absolute top-1/4 -right-20 w-96 h-96 bg-peluPurple/10 rounded-full blur-[120px]"
+      ></div>
+      <div
+        class="absolute bottom-1/4 -left-20 w-96 h-96 bg-purple-900/10 rounded-full blur-[120px]"
+      ></div>
+
+      <div
+        class="max-w-7xl mx-auto px-6 w-full grid md:grid-cols-2 gap-12 lg:gap-16 items-center"
+      >
+        <div
+          class="reveal order-2 md:order-1 text-center md:text-left flex flex-col items-center md:items-start"
+        >
+          <div
+            class="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-peluPurple/30 bg-peluPurple/5 mb-6"
+          >
+            <span
+              class="w-2 h-2 rounded-full bg-peluPurple animate-pulse"
+            ></span>
+            <span
+              class="text-[10px] font-bold uppercase tracking-[0.2em] text-peluPurple"
+              >Accepting Content Projects</span
+            >
+          </div>
+
+          <h1
+            class="font-sans text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-extrabold leading-[1.05] tracking-tight mb-6"
+          >
+            Turning Complex
+            <span class="text-peluPurple">Crypto Ideas</span> Into Simple Words.
+          </h1>
+
+          <p
+            class="text-sm sm:text-base md:text-lg text-gray-400 max-w-lg mb-10 leading-relaxed font-normal"
+          >
+            I break down complicated blockchain concepts, DeFi mechanics, and
+            deep Web3 trends into clear, readable stories that anyone can easily
+            follow and remember.
+          </p>
+
+          <div class="flex flex-col sm:flex-row gap-4 w-full sm:w-auto">
+            <a
+              href="https://x.com/Pelutzy"
+              target="_blank"
+              class="flex items-center justify-center gap-3 px-8 py-4 bg-peluPurple text-white font-bold uppercase text-xs tracking-widest rounded-sm hover:bg-white hover:text-black transition-all duration-300 shadow-lg shadow-peluPurple/20"
+            >
+              <iconify-icon icon="ri:article-line" width="16"></iconify-icon>
+              Read My Work
+            </a>
+            <a
+              href="https://x.com/Pelutzy"
+              target="_blank"
+              class="flex items-center justify-center gap-3 px-8 py-4 border border-white/10 text-white font-bold uppercase text-xs tracking-widest rounded-sm hover:bg-white/5 transition-all"
+            >
+              <iconify-icon icon="ri:chat-3-line" width="16"></iconify-icon>
+              Start A Project
+            </a>
+          </div>
+        </div>
+
+        <div
+          class="reveal order-1 md:order-2 relative flex justify-center items-center"
+          style="transition-delay: 200ms"
+        >
+          <div
+            class="absolute w-[104%] h-[104%] border border-peluPurple/20 rounded-full animate-[spin_45s_linear_infinite] hidden sm:block"
+          ></div>
+
+          <div
+            class="relative z-10 w-64 h-64 sm:w-80 sm:h-80 md:w-full max-w-md aspect-square rounded-2xl overflow-hidden border border-white/10 shadow-2xl"
+          >
+            <img
+              src="pelu2.jpg"
+              class="w-full h-full object-cover transition-all duration-700"
+              alt="Pelutzy Portrait"
+            />
+            <div
+              class="absolute inset-0 bg-gradient-to-t from-brandDark/80 via-transparent to-transparent"
+            ></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="max-w-7xl mx-auto px-6 my-4">
+  <hr class="border-t border-purple-950/40 relative">
+  <div class="w-16 h-[2px] bg-gradient-to-r from-peluPurple to-transparent -mt-[1.5px]"></div>
+</div>
+
+<section id="impact" class="relative pt-24 pb-16 px-6 overflow-hidden">
+  <div class="max-w-6xl mx-auto">
+    
+    <div class="reveal mb-12 text-center md:text-left">
+      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-peluPurple/30 bg-peluPurple/5 mb-4">
+        <span class="text-[10px] font-bold uppercase tracking-[0.2em] text-peluPurple">The Core Value</span>
+      </div>
+      <h2 class="text-3xl sm:text-4xl md:text-5xl font-sans font-extrabold tracking-tight text-white uppercase leading-tight">
+        Clarity Drives <span class="text-transparent bg-clip-text bg-gradient-to-r from-purple-400 to-peluNeon">Real Adoption.</span>
+      </h2>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-stretch">
+      
+      <div class="reveal md:col-span-5 p-8 bg-purple-950/10 border border-purple-950/50 rounded-2xl flex flex-col justify-between group hover:border-peluPurple/40 transition-all duration-300">
+        <div>
+          <iconify-icon icon="ri:double-quotes-l" class="text-peluPurple text-4xl mb-6 block"></iconify-icon>
+          <p class="text-xl sm:text-2xl font-sans font-bold text-white leading-snug">
+            Most people don’t struggle with crypto because it’s hard. They struggle because it’s not explained clearly.
+          </p>
+        </div>
+        <p class="text-xs font-mono text-peluNeon uppercase tracking-widest mt-8">
+          Pelutzy's Core Philosophy
+        </p>
+      </div>
+
+      <div class="md:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-6">
+        
+        <div class="reveal p-6 bg-purple-950/5 border border-purple-950/40 rounded-xl hover:border-peluPurple/30 transition-all duration-300 flex flex-col justify-between">
+          <div class="h-10 w-10 rounded-lg bg-peluPurple/10 flex items-center justify-center mb-4">
+            <iconify-icon icon="ri:user-add-line" class="text-peluPurple text-xl"></iconify-icon>
+          </div>
+          <div>
+            <h4 class="font-sans font-bold text-base text-white mb-1 uppercase tracking-tight">Onboard Faster</h4>
+            <p class="text-xs sm:text-sm text-gray-400 leading-relaxed">Helping new users understand Web3 concepts quickly without getting stuck in the confusion.</p>
+          </div>
+        </div>
+
+        <div class="reveal p-6 bg-purple-950/5 border border-purple-950/40 rounded-xl hover:border-peluPurple/30 transition-all duration-300 flex flex-col justify-between" style="transition-delay: 100ms;">
+          <div class="h-10 w-10 rounded-lg bg-peluPurple/10 flex items-center justify-center mb-4">
+            <iconify-icon icon="ri:chat-voice-line" class="text-peluPurple text-xl"></iconify-icon>
+          </div>
+          <div>
+            <h4 class="font-sans font-bold text-base text-white mb-1 uppercase tracking-tight">Communicate Better</h4>
+            <p class="text-xs sm:text-sm text-gray-400 leading-relaxed">Giving crypto projects the exact messaging they need to explain their value clearly to the market.</p>
+          </div>
+        </div>
+
+        <div class="reveal p-6 bg-purple-950/5 border border-purple-950/40 rounded-xl hover:border-peluPurple/30 transition-all duration-300 flex flex-col justify-between" style="transition-delay: 200ms;">
+          <div class="h-10 w-10 rounded-lg bg-peluPurple/10 flex items-center justify-center mb-4">
+            <iconify-icon icon="ri:discuss-line" class="text-peluPurple text-xl"></iconify-icon>
+          </div>
+          <div>
+            <h4 class="font-sans font-bold text-base text-white mb-1 uppercase tracking-tight">Stay Informed</h4>
+            <p class="text-xs sm:text-sm text-gray-400 leading-relaxed">Keeping community members actively updated and engaged with stories that make complete sense.</p>
+          </div>
+        </div>
+
+        <div class="reveal p-6 bg-purple-950/5 border border-purple-950/40 rounded-xl hover:border-peluPurple/30 transition-all duration-300 flex flex-col justify-between" style="transition-delay: 300ms;">
+          <div class="h-10 w-10 rounded-lg bg-peluPurple/10 flex items-center justify-center mb-4">
+            <iconify-icon icon="ri:compass-discover-line" class="text-peluPurple text-xl"></iconify-icon>
+          </div>
+          <div>
+            <h4 class="font-sans font-bold text-base text-white mb-1 uppercase tracking-tight">Easy to Follow</h4>
+            <p class="text-xs sm:text-sm text-gray-400 leading-relaxed">Simplifying moving market trends into easy stories that people love to share and talk about.</p>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<div class="max-w-7xl mx-auto px-6 my-4">
+  <hr class="border-t border-purple-950/40 relative">
+  <div class="w-16 h-[2px] bg-gradient-to-r from-peluPurple to-transparent -mt-[1.5px]"></div>
+</div>
+
+<section id="services" class="relative pt-24 pb-16 px-6 overflow-hidden">
+  <div class="max-w-6xl mx-auto">
+    
+    <div class="reveal mb-12 text-center md:text-left">
+      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-peluPurple/30 bg-peluPurple/5 mb-4">
+        <span class="text-[10px] font-bold uppercase tracking-[0.2em] text-peluPurple">My Offerings</span>
+      </div>
+      <h2 class="text-3xl sm:text-4xl md:text-5xl font-sans font-extrabold tracking-tight text-white uppercase leading-tight">
+        How I Help <br class="hidden sm:block"><span class="text-peluPurple">Web3 Projects</span> Grow.
+      </h2>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      
+      <div class="reveal p-6 bg-purple-950/5 border border-purple-950/40 rounded-2xl hover:border-peluPurple/40 hover:bg-purple-950/10 transition-all duration-300 flex flex-col justify-between group">
+        <div>
+          <div class="w-12 h-12 rounded-xl bg-purple-950/30 border border-peluPurple/20 flex items-center justify-center mb-6 group-hover:bg-peluPurple/20 transition-all">
+            <iconify-icon icon="ri:edit-box-line" class="text-peluPurple text-2xl"></iconify-icon>
+          </div>
+          <h3 class="font-sans font-bold text-xl text-white mb-2 tracking-tight group-hover:text-peluPurple transition-colors">Crypto Content Writing</h3>
+          <p class="text-xs sm:text-sm text-gray-400 leading-relaxed">
+            Writing high-quality, targeted articles and copy tailored directly for audiences navigating the crypto market.
+          </p>
+        </div>
+        <div class="w-full h-[1px] bg-purple-950/40 mt-6 pt-4 flex items-center justify-between text-[11px] font-mono text-peluNeon">
+          <span>Delivery: Articles / Copy</span>
+          <iconify-icon icon="ri:arrow-right-up-line" class="text-sm"></iconify-icon>
+        </div>
+      </div>
+
+      <div class="reveal p-6 bg-purple-950/5 border border-purple-950/40 rounded-2xl hover:border-peluPurple/40 hover:bg-purple-950/10 transition-all duration-300 flex flex-col justify-between group" style="transition-delay: 100ms;">
+        <div>
+          <div class="w-12 h-12 rounded-xl bg-purple-950/30 border border-peluPurple/20 flex items-center justify-center mb-6 group-hover:bg-peluPurple/20 transition-all">
+            <iconify-icon icon="ri:twitter-x-line" class="text-peluPurple text-2xl"></iconify-icon>
+          </div>
+          <h3 class="font-sans font-bold text-xl text-white mb-2 tracking-tight group-hover:text-peluPurple transition-colors">Educational Threads</h3>
+          <p class="text-xs sm:text-sm text-gray-400 leading-relaxed">
+            Creating highly engaging written threads on platforms like X and Farcaster that break down news into shareable posts.
+          </p>
+        </div>
+        <div class="w-full h-[1px] bg-purple-950/40 mt-6 pt-4 flex items-center justify-between text-[11px] font-mono text-peluNeon">
+          <span>Delivery: Social Threads</span>
+          <iconify-icon icon="ri:arrow-right-up-line" class="text-sm"></iconify-icon>
+        </div>
+      </div>
+
+      <div class="reveal p-6 bg-purple-950/5 border border-purple-950/40 rounded-2xl hover:border-peluPurple/40 hover:bg-purple-950/10 transition-all duration-300 flex flex-col justify-between group" style="transition-delay: 200ms;">
+        <div>
+          <div class="w-12 h-12 rounded-xl bg-purple-950/30 border border-peluPurple/20 flex items-center justify-center mb-6 group-hover:bg-peluPurple/20 transition-all">
+            <iconify-icon icon="ri:mind-map" class="text-peluPurple text-2xl"></iconify-icon>
+          </div>
+          <h3 class="font-sans font-bold text-xl text-white mb-2 tracking-tight group-hover:text-peluPurple transition-colors">Narrative Simplification</h3>
+          <p class="text-xs sm:text-sm text-gray-400 leading-relaxed">
+            Stripping away heavy technical clutter from your project updates so your core message is instantly clear to investors and users.
+          </p>
+        </div>
+        <div class="w-full h-[1px] bg-purple-950/40 mt-6 pt-4 flex items-center justify-between text-[11px] font-mono text-peluNeon">
+          <span>Delivery: Messaging Guides</span>
+          <iconify-icon icon="ri:arrow-right-up-line" class="text-sm"></iconify-icon>
+        </div>
+      </div>
+
+      <div class="reveal p-6 bg-purple-950/5 border border-purple-950/40 rounded-2xl hover:border-peluPurple/40 hover:bg-purple-950/10 transition-all duration-300 flex flex-col justify-between group" style="transition-delay: 300ms;">
+        <div>
+          <div class="w-12 h-12 rounded-xl bg-purple-950/30 border border-peluPurple/20 flex items-center justify-center mb-6 group-hover:bg-peluPurple/20 transition-all">
+            <iconify-icon icon="ri:lightbulb-flash-line" class="text-peluPurple text-2xl"></iconify-icon>
+          </div>
+          <h3 class="font-sans font-bold text-xl text-white mb-2 tracking-tight group-hover:text-peluPurple transition-colors">Protocol & Tech Explainers</h3>
+          <p class="text-xs sm:text-sm text-gray-400 leading-relaxed">
+            Turning complicated smart contract functions or protocol layers into easy-to-read walk-throughs and documentation.
+          </p>
+        </div>
+        <div class="w-full h-[1px] bg-purple-950/40 mt-6 pt-4 flex items-center justify-between text-[11px] font-mono text-peluNeon">
+          <span>Delivery: Litepapers / Guides</span>
+          <iconify-icon icon="ri:arrow-right-up-line" class="text-sm"></iconify-icon>
+        </div>
+      </div>
+
+      <div class="reveal p-6 bg-purple-950/5 border border-purple-950/40 rounded-2xl hover:border-peluPurple/40 hover:bg-purple-950/10 transition-all duration-300 flex flex-col justify-between group" style="transition-delay: 400ms;">
+        <div>
+          <div class="w-12 h-12 rounded-xl bg-purple-950/30 border border-peluPurple/20 flex items-center justify-center mb-6 group-hover:bg-peluPurple/20 transition-all">
+            <iconify-icon icon="ri:article-line" class="text-peluPurple text-2xl"></iconify-icon>
+          </div>
+          <h3 class="font-sans font-bold text-xl text-white mb-2 tracking-tight group-hover:text-peluPurple transition-colors">Web3 Blog Content</h3>
+          <p class="text-xs sm:text-sm text-gray-400 leading-relaxed">
+            Producing clean, long-form articles that build your project’s domain authority and keep your official channels active.
+          </p>
+        </div>
+        <div class="w-full h-[1px] bg-purple-950/40 mt-6 pt-4 flex items-center justify-between text-[11px] font-mono text-peluNeon">
+          <span>Delivery: Medium / Mirror / Blogs</span>
+          <iconify-icon icon="ri:arrow-right-up-line" class="text-sm"></iconify-icon>
+        </div>
+      </div>
+
+      <div class="reveal p-6 bg-purple-950/5 border border-purple-950/40 rounded-2xl hover:border-peluPurple/40 hover:bg-purple-950/10 transition-all duration-300 flex flex-col justify-between group" style="transition-delay: 500ms;">
+        <div>
+          <div class="w-12 h-12 rounded-xl bg-purple-950/30 border border-peluPurple/20 flex items-center justify-center mb-6 group-hover:bg-peluPurple/20 transition-all">
+            <iconify-icon icon="ri:shield-user-line" class="text-peluPurple text-2xl"></iconify-icon>
+          </div>
+          <h3 class="font-sans font-bold text-xl text-white mb-2 tracking-tight group-hover:text-peluPurple transition-colors">Community Onboarding Content</h3>
+          <p class="text-xs sm:text-sm text-gray-400 leading-relaxed">
+            Designing helpful informational modules and easy-to-share answers for Discord, Telegram, or Notion channels.
+          </p>
+        </div>
+        <div class="w-full h-[1px] bg-purple-950/40 mt-6 pt-4 flex items-center justify-between text-[11px] font-mono text-peluNeon">
+          <span>Delivery: Knowledge Modules</span>
+          <iconify-icon icon="ri:arrow-right-up-line" class="text-sm"></iconify-icon>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<div class="max-w-7xl mx-auto px-6 my-4">
+  <hr class="border-t border-purple-950/40 relative">
+  <div class="w-16 h-[2px] bg-gradient-to-r from-peluPurple to-transparent -mt-[1.5px]"></div>
+</div><section id="services" class="relative pt-24 pb-16 px-6 overflow-hidden">
+  <div class="max-w-6xl mx-auto">
+    
+    <div class="reveal mb-12 text-center md:text-left">
+      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-peluPurple/30 bg-peluPurple/5 mb-4">
+        <span class="text-[10px] font-bold uppercase tracking-[0.2em] text-peluPurple">My Offerings</span>
+      </div>
+      <h2 class="text-3xl sm:text-4xl md:text-5xl font-sans font-extrabold tracking-tight text-white uppercase leading-tight">
+        How I Help <br class="hidden sm:block"><span class="text-peluPurple">Web3 Projects</span> Grow.
+      </h2>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      
+      <div class="reveal p-6 bg-purple-950/5 border border-purple-950/40 rounded-2xl hover:border-peluPurple/40 hover:bg-purple-950/10 transition-all duration-300 flex flex-col justify-between group">
+        <div>
+          <div class="w-12 h-12 rounded-xl bg-purple-950/30 border border-peluPurple/20 flex items-center justify-center mb-6 group-hover:bg-peluPurple/20 transition-all">
+            <iconify-icon icon="ri:edit-box-line" class="text-peluPurple text-2xl"></iconify-icon>
+          </div>
+          <h3 class="font-sans font-bold text-xl text-white mb-2 tracking-tight group-hover:text-peluPurple transition-colors">Crypto Content Writing</h3>
+          <p class="text-xs sm:text-sm text-gray-400 leading-relaxed">
+            Writing high-quality, targeted articles and copy tailored directly for audiences navigating the crypto market.
+          </p>
+        </div>
+        <div class="w-full h-[1px] bg-purple-950/40 mt-6 pt-4 flex items-center justify-between text-[11px] font-mono text-peluNeon">
+          <span>Delivery: Articles / Copy</span>
+          <iconify-icon icon="ri:arrow-right-up-line" class="text-sm"></iconify-icon>
+        </div>
+      </div>
+
+      <div class="reveal p-6 bg-purple-950/5 border border-purple-950/40 rounded-2xl hover:border-peluPurple/40 hover:bg-purple-950/10 transition-all duration-300 flex flex-col justify-between group" style="transition-delay: 100ms;">
+        <div>
+          <div class="w-12 h-12 rounded-xl bg-purple-950/30 border border-peluPurple/20 flex items-center justify-center mb-6 group-hover:bg-peluPurple/20 transition-all">
+            <iconify-icon icon="ri:twitter-x-line" class="text-peluPurple text-2xl"></iconify-icon>
+          </div>
+          <h3 class="font-sans font-bold text-xl text-white mb-2 tracking-tight group-hover:text-peluPurple transition-colors">Educational Threads</h3>
+          <p class="text-xs sm:text-sm text-gray-400 leading-relaxed">
+            Creating highly engaging written threads on platforms like X and Farcaster that break down news into shareable posts.
+          </p>
+        </div>
+        <div class="w-full h-[1px] bg-purple-950/40 mt-6 pt-4 flex items-center justify-between text-[11px] font-mono text-peluNeon">
+          <span>Delivery: Social Threads</span>
+          <iconify-icon icon="ri:arrow-right-up-line" class="text-sm"></iconify-icon>
+        </div>
+      </div>
+
+      <div class="reveal p-6 bg-purple-950/5 border border-purple-950/40 rounded-2xl hover:border-peluPurple/40 hover:bg-purple-950/10 transition-all duration-300 flex flex-col justify-between group" style="transition-delay: 200ms;">
+        <div>
+          <div class="w-12 h-12 rounded-xl bg-purple-950/30 border border-peluPurple/20 flex items-center justify-center mb-6 group-hover:bg-peluPurple/20 transition-all">
+            <iconify-icon icon="ri:mind-map" class="text-peluPurple text-2xl"></iconify-icon>
+          </div>
+          <h3 class="font-sans font-bold text-xl text-white mb-2 tracking-tight group-hover:text-peluPurple transition-colors">Narrative Simplification</h3>
+          <p class="text-xs sm:text-sm text-gray-400 leading-relaxed">
+            Stripping away heavy technical clutter from your project updates so your core message is instantly clear to investors and users.
+          </p>
+        </div>
+        <div class="w-full h-[1px] bg-purple-950/40 mt-6 pt-4 flex items-center justify-between text-[11px] font-mono text-peluNeon">
+          <span>Delivery: Messaging Guides</span>
+          <iconify-icon icon="ri:arrow-right-up-line" class="text-sm"></iconify-icon>
+        </div>
+      </div>
+
+      <div class="reveal p-6 bg-purple-950/5 border border-purple-950/40 rounded-2xl hover:border-peluPurple/40 hover:bg-purple-950/10 transition-all duration-300 flex flex-col justify-between group" style="transition-delay: 300ms;">
+        <div>
+          <div class="w-12 h-12 rounded-xl bg-purple-950/30 border border-peluPurple/20 flex items-center justify-center mb-6 group-hover:bg-peluPurple/20 transition-all">
+            <iconify-icon icon="ri:lightbulb-flash-line" class="text-peluPurple text-2xl"></iconify-icon>
+          </div>
+          <h3 class="font-sans font-bold text-xl text-white mb-2 tracking-tight group-hover:text-peluPurple transition-colors">Protocol & Tech Explainers</h3>
+          <p class="text-xs sm:text-sm text-gray-400 leading-relaxed">
+            Turning complicated smart contract functions or protocol layers into easy-to-read walk-throughs and documentation.
+          </p>
+        </div>
+        <div class="w-full h-[1px] bg-purple-950/40 mt-6 pt-4 flex items-center justify-between text-[11px] font-mono text-peluNeon">
+          <span>Delivery: Litepapers / Guides</span>
+          <iconify-icon icon="ri:arrow-right-up-line" class="text-sm"></iconify-icon>
+        </div>
+      </div>
+
+      <div class="reveal p-6 bg-purple-950/5 border border-purple-950/40 rounded-2xl hover:border-peluPurple/40 hover:bg-purple-950/10 transition-all duration-300 flex flex-col justify-between group" style="transition-delay: 400ms;">
+        <div>
+          <div class="w-12 h-12 rounded-xl bg-purple-950/30 border border-peluPurple/20 flex items-center justify-center mb-6 group-hover:bg-peluPurple/20 transition-all">
+            <iconify-icon icon="ri:article-line" class="text-peluPurple text-2xl"></iconify-icon>
+          </div>
+          <h3 class="font-sans font-bold text-xl text-white mb-2 tracking-tight group-hover:text-peluPurple transition-colors">Web3 Blog Content</h3>
+          <p class="text-xs sm:text-sm text-gray-400 leading-relaxed">
+            Producing clean, long-form articles that build your project’s domain authority and keep your official channels active.
+          </p>
+        </div>
+        <div class="w-full h-[1px] bg-purple-950/40 mt-6 pt-4 flex items-center justify-between text-[11px] font-mono text-peluNeon">
+          <span>Delivery: Medium / Mirror / Blogs</span>
+          <iconify-icon icon="ri:arrow-right-up-line" class="text-sm"></iconify-icon>
+        </div>
+      </div>
+
+      <div class="reveal p-6 bg-purple-950/5 border border-purple-950/40 rounded-2xl hover:border-peluPurple/40 hover:bg-purple-950/10 transition-all duration-300 flex flex-col justify-between group" style="transition-delay: 500ms;">
+        <div>
+          <div class="w-12 h-12 rounded-xl bg-purple-950/30 border border-peluPurple/20 flex items-center justify-center mb-6 group-hover:bg-peluPurple/20 transition-all">
+            <iconify-icon icon="ri:shield-user-line" class="text-peluPurple text-2xl"></iconify-icon>
+          </div>
+          <h3 class="font-sans font-bold text-xl text-white mb-2 tracking-tight group-hover:text-peluPurple transition-colors">Community Onboarding Content</h3>
+          <p class="text-xs sm:text-sm text-gray-400 leading-relaxed">
+            Designing helpful informational modules and easy-to-share answers for Discord, Telegram, or Notion channels.
+          </p>
+        </div>
+        <div class="w-full h-[1px] bg-purple-950/40 mt-6 pt-4 flex items-center justify-between text-[11px] font-mono text-peluNeon">
+          <span>Delivery: Knowledge Modules</span>
+          <iconify-icon icon="ri:arrow-right-up-line" class="text-sm"></iconify-icon>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<div class="max-w-7xl mx-auto px-6 my-4">
+  <hr class="border-t border-purple-950/40 relative">
+  <div class="w-16 h-[2px] bg-gradient-to-r from-peluPurple to-transparent -mt-[1.5px]"></div>
+</div>
+
+<section id="philosophy" class="relative pt-24 pb-16 px-6 overflow-hidden">
+  <div class="absolute inset-0 bg-radial-gradient from-purple-950/10 via-transparent to-transparent pointer-events-none"></div>
+
+  <div class="max-w-4xl mx-auto text-center">
+    
+    <div class="reveal inline-flex items-center gap-2 px-3 py-1 rounded-full border border-peluPurple/30 bg-peluPurple/5 mb-8">
+      <iconify-icon icon="ri:sparkles-line" class="text-peluPurple text-xs"></iconify-icon>
+      <span class="text-[10px] font-bold uppercase tracking-[0.2em] text-peluPurple">Core Belief</span>
+    </div>
+
+    <div class="reveal">
+      <h2 class="font-sans text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-extrabold text-white tracking-tight uppercase leading-tight mb-8">
+        Clarity is <span class="text-transparent bg-clip-text bg-gradient-to-r from-peluPurple via-purple-400 to-peluNeon">Power.</span>
+      </h2>
+    </div>
+
+    <div class="reveal max-w-2xl mx-auto space-y-6" style="transition-delay: 150ms;">
+      <p class="font-sans font-medium text-lg sm:text-xl md:text-2xl text-gray-200 leading-relaxed tracking-tight">
+        In Web3, complexity is everywhere. But the projects that win are the ones people understand the fastest.
+      </p>
+      
+      <p class="text-xs sm:text-sm md:text-base text-gray-400 font-normal leading-relaxed">
+        My single focus is to completely remove confusion and replace it with absolute clarity, because real understanding is the only thing that drives sustainable user adoption.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<div class="max-w-7xl mx-auto px-6 my-4">
+  <hr class="border-t border-purple-950/40 relative">
+  <div class="w-16 h-[2px] bg-gradient-to-r from-peluPurple to-transparent -mt-[1.5px]"></div>
+</div>
+
+<section id="process" class="relative pt-24 pb-16 px-6 overflow-hidden">
+  <div class="max-w-6xl mx-auto">
+    
+    <div class="reveal mb-12 text-center md:text-left">
+      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-peluPurple/30 bg-peluPurple/5 mb-4">
+        <span class="text-[10px] font-bold uppercase tracking-[0.2em] text-peluPurple">My Execution</span>
+      </div>
+      <h2 class="text-3xl sm:text-4xl md:text-5xl font-sans font-extrabold tracking-tight text-white uppercase leading-tight">
+        How I <span class="text-peluPurple">Write & Deliver.</span>
+      </h2>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+      
+      <div class="reveal p-6 bg-purple-950/5 border border-purple-950/40 rounded-xl hover:border-peluPurple/30 transition-all duration-300 relative overflow-hidden group">
+        <div class="absolute -right-4 -top-4 text-7xl font-sans font-extrabold text-purple-950/10 group-hover:text-purple-950/20 transition-colors pointer-events-none select-none">1</div>
+        <div class="h-8 w-8 rounded-full bg-peluPurple/10 text-peluPurple flex items-center justify-center font-sans font-bold text-xs mb-4">
+          01
+        </div>
+        <h4 class="font-sans font-bold text-base text-white mb-2 uppercase tracking-tight">Research First</h4>
+        <p class="text-xs sm:text-sm text-gray-400 leading-relaxed">
+          Digging deep into the protocol facts and documentation before writing a single word.
+        </p>
+      </div>
+
+      <div class="reveal p-6 bg-purple-950/5 border border-purple-950/40 rounded-xl hover:border-peluPurple/30 transition-all duration-300 relative overflow-hidden group" style="transition-delay: 100ms;">
+        <div class="absolute -right-4 -top-4 text-7xl font-sans font-extrabold text-purple-950/10 group-hover:text-purple-950/20 transition-colors pointer-events-none select-none">2</div>
+        <div class="h-8 w-8 rounded-full bg-peluPurple/10 text-peluPurple flex items-center justify-center font-sans font-bold text-xs mb-4">
+          02
+        </div>
+        <h4 class="font-sans font-bold text-base text-white mb-2 uppercase tracking-tight">Strip the Jargon</h4>
+        <p class="text-xs sm:text-sm text-gray-400 leading-relaxed">
+          Choosing simple, daily language over heavy, confusing tech phrasing every single time.
+        </p>
+      </div>
+
+      <div class="reveal p-6 bg-purple-950/5 border border-purple-950/40 rounded-xl hover:border-peluPurple/30 transition-all duration-300 relative overflow-hidden group" style="transition-delay: 200ms;">
+        <div class="absolute -right-4 -top-4 text-7xl font-sans font-extrabold text-purple-950/10 group-hover:text-purple-950/20 transition-colors pointer-events-none select-none">3</div>
+        <div class="h-8 w-8 rounded-full bg-peluPurple/10 text-peluPurple flex items-center justify-center font-sans font-bold text-xs mb-4">
+          03
+        </div>
+        <h4 class="font-sans font-bold text-base text-white mb-2 uppercase tracking-tight">Pure Focus</h4>
+        <p class="text-xs sm:text-sm text-gray-400 leading-relaxed">
+          Focusing entirely on getting the reader to understand, rather than making things look complex.
+        </p>
+      </div>
+
+      <div class="reveal p-6 bg-purple-950/5 border border-purple-950/40 rounded-xl hover:border-peluPurple/30 transition-all duration-300 relative overflow-hidden group" style="transition-delay: 300ms;">
+        <div class="absolute -right-4 -top-4 text-7xl font-sans font-extrabold text-purple-950/10 group-hover:text-purple-950/20 transition-colors pointer-events-none select-none">4</div>
+        <div class="h-8 w-8 rounded-full bg-peluPurple/10 text-peluPurple flex items-center justify-center font-sans font-bold text-xs mb-4">
+          04
+        </div>
+        <h4 class="font-sans font-bold text-base text-white mb-2 uppercase tracking-tight">Shareable Ideas</h4>
+        <p class="text-xs sm:text-sm text-gray-400 leading-relaxed">
+          Structuring content so it is incredibly easy for readers to share, quote, and remember.
+        </p>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<div class="max-w-7xl mx-auto px-6 my-4">
+  <hr class="border-t border-purple-950/40 relative">
+  <div class="w-16 h-[2px] bg-gradient-to-r from-peluPurple to-transparent -mt-[1.5px]"></div>
+</div>
+
+<section id="contact" class="relative pt-24 pb-12 px-6 overflow-hidden">
+  <div class="absolute bottom-0 right-0 w-80 h-80 bg-peluPurple/5 rounded-full blur-[100px] pointer-events-none"></div>
+
+  <div class="max-w-6xl mx-auto">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start border-b border-purple-950/40 pb-16">
+      
+      <div class="reveal lg:col-span-5">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-peluPurple/30 bg-peluPurple/5 mb-4">
+          <span class="text-[10px] font-bold uppercase tracking-[0.2em] text-peluPurple">Get In Touch</span>
+        </div>
+        <h2 class="text-3xl sm:text-4xl md:text-5xl font-sans font-extrabold tracking-tight text-white mb-6 uppercase leading-tight">
+          Let’s Work <br><span class="text-peluPurple">Together.</span>
+        </h2>
+        <p class="text-sm sm:text-base text-gray-400 mb-8 leading-relaxed font-normal">
+          If you are building a Web3 project and need clean, high-impact content that your community actually understands, let’s connect.
+        </p>
+
+        <div class="space-y-3">
+          <div class="flex items-center gap-3 text-xs sm:text-sm text-gray-300">
+            <iconify-icon icon="ri:checkbox-circle-fill" class="text-peluPurple text-lg"></iconify-icon>
+            <span>High-quality content writing</span>
+          </div>
+          <div class="flex items-center gap-3 text-xs sm:text-sm text-gray-300">
+            <iconify-icon icon="ri:checkbox-circle-fill" class="text-peluPurple text-lg"></iconify-icon>
+            <span>Crypto education materials</span>
+          </div>
+          <div class="flex items-center gap-3 text-xs sm:text-sm text-gray-300">
+            <iconify-icon icon="ri:checkbox-circle-fill" class="text-peluPurple text-lg"></iconify-icon>
+            <span>Narrative simplification for protocols</span>
+          </div>
+          <div class="flex items-center gap-3 text-xs sm:text-sm text-gray-300">
+            <iconify-icon icon="ri:checkbox-circle-fill" class="text-peluPurple text-lg"></iconify-icon>
+            <span>Building deep community understanding</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="reveal lg:col-span-7 w-full" style="transition-delay: 200ms;">
+        <div class="p-6 sm:p-8 bg-purple-950/5 border border-purple-950/50 rounded-2xl">
+          <h3 class="font-sans font-bold text-xl text-white mb-2 uppercase tracking-tight">Send a Message</h3>
+          <p class="text-xs sm:text-sm text-gray-400 mb-6">Choose whichever platform works best for your team. Let's start the conversation.</p>
+          
+          <div class="space-y-4">
+            
+            <a href="https://t.me/pelutzy" target="_blank" 
+               class="flex items-center justify-between p-4 bg-purple-950/20 border border-purple-950/60 rounded-xl hover:border-peluPurple hover:bg-purple-950/30 transition-all duration-300 group">
+              <div class="flex items-center gap-4">
+                <div class="w-10 h-10 rounded-lg bg-sky-500/10 flex items-center justify-center text-sky-400">
+                  <iconify-icon icon="ri:telegram-line" class="text-xl"></iconify-icon>
+                </div>
+                <div class="text-left">
+                  <h4 class="font-sans font-bold text-sm text-white uppercase tracking-tight">Telegram</h4>
+                  <p class="text-[11px] text-gray-400">Perfect for quick chat updates</p>
+                </div>
+              </div>
+              <iconify-icon icon="ri:arrow-right-line" class="text-gray-500 group-hover:text-peluPurple group-hover:translate-x-1 transition-all"></iconify-icon>
+            </a>
+
+            <a href="https://x.com/Pelutzy" target="_blank" 
+               class="flex items-center justify-between p-4 bg-purple-950/20 border border-purple-950/60 rounded-xl hover:border-peluPurple hover:bg-purple-950/30 transition-all duration-300 group">
+              <div class="flex items-center gap-4">
+                <div class="w-10 h-10 rounded-lg bg-peluPurple/10 flex items-center justify-center text-peluPurple">
+                  <iconify-icon icon="ri:mail-send-line" class="text-xl"></iconify-icon>
+                </div>
+                <div class="text-left">
+                  <h4 class="font-sans font-bold text-sm text-white uppercase tracking-tight">Direct Email</h4>
+                  <p class="text-[11px] text-gray-400">For long-form details and scoping</p>
+                </div>
+              </div>
+              <iconify-icon icon="ri:arrow-right-line" class="text-gray-500 group-hover:text-peluPurple group-hover:translate-x-1 transition-all"></iconify-icon>
+            </a>
+
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
+      <div class="flex flex-col gap-1">
+        <span class="font-sans font-extrabold text-white text-base tracking-tight uppercase">Pelutzy</span>
+        <p class="text-xs text-gray-500">Making crypto simple, readable, and accessible.</p>
+      </div>
+      <p class="text-[11px] font-mono text-gray-600 tracking-wider">
+        © 2026 PELUTZY. ALL RIGHTS RESERVED.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+    <script>
+      const observerOptions = { threshold: 0.1 };
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("active");
+          }
+        });
+      }, observerOptions);
+
+      window.addEventListener("DOMContentLoaded", () => {
+        document
+          .querySelectorAll(".reveal")
+          .forEach((el) => observer.observe(el));
+      });
+    </script>
+  </body>
+</html>
